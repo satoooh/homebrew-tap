@@ -1,6 +1,6 @@
 cask "sutto" do
-  version "1.7.0"
-  sha256 "1970dd03423179373c1a26f98605caf6de6a5363bd27b0c7e387c8b02d9a12ca"
+  version "1.7.1"
+  sha256 "5938a74be1fb5d01a81617b9420386d85fc0061d77ad5784dbb6b3e153a3cb14"
 
   url "https://github.com/satoooh/sutto/releases/download/v#{version}/Sutto-#{version}-arm64.zip"
   name "Sutto"
